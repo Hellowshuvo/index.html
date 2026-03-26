@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/pizzaburg.html" },
+    { "source": "/(.*)", "destination": "/pizzaburg.html" }
+  ]
+}
